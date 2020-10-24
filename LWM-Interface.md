@@ -1,5 +1,5 @@
 `get_player(player) ->`
-```json
+```yaml
 {
     'id': <int>,
     'name': <str>,
@@ -23,7 +23,7 @@
 ```
 
 `get_clan(clan) ->`
-```json
+```yaml
 {
     'id': <int>,
     'name': <str>,
