@@ -3,6 +3,7 @@
 {
     'id': <int>,
     'name': <str>,
+    'level': <int>,
     'description': <str>,
     'url':
     {
