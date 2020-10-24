@@ -4,7 +4,8 @@
     'id': <int>,
     'name': <str>,
     'description': <str>,
-    'url': {
+    'url':
+    {
         'ru': <str>,
         'com': <str>
     },
@@ -12,7 +13,8 @@
         {
             'id': <int>,
             'name': <str>,
-            'url': {
+            'url':
+            {
                 'ru': <str>,
                 'com': <str>
             }
@@ -28,7 +30,8 @@
     'id': <int>,
     'name': <str>,
     'description': <str>,
-    'url': {
+    'url':
+    {
         'ru': <str>,
         'com': <str>
     },
@@ -39,7 +42,8 @@
             'level': <int>,
             'event_points': <int>,
             'event_status': 'green' v 'blue',
-            'url': {
+            'url':
+            {
                 'ru': <str>,
                 'com': <str>
             }
