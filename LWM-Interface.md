@@ -38,9 +38,11 @@
     },
     'members': [
         {
+            'clan_order': <int>,
             'id': <int>,
             'name': <int>,
             'level': <int>,
+            'description': <str>
             'event_points': <int>,
             'event_status': 'green' v 'blue',
             'url':
