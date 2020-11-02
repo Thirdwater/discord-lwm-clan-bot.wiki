@@ -10,8 +10,8 @@
         'ru': <str>,
         'com': <str>
     },
-    'clans': [
-        {
+    'clans': {
+        'clan_id' <str>: {
             'id': <int>,
             'name': <str>,
             'url':
@@ -21,7 +21,7 @@
             }
         },
         ...
-    ]
+    }
 }
 ```
 
@@ -36,8 +36,8 @@
         'ru': <str>,
         'com': <str>
     },
-    'members': [
-        {
+    'members': {
+        'member_id' <str>: {
             'clan_order': <int>,
             'id': <int>,
             'name': <int>,
@@ -52,6 +52,6 @@
             }
         },
         ...
-    ]
+    }
 }
 ```
